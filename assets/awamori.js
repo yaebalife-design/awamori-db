@@ -105,14 +105,25 @@
   document.addEventListener("DOMContentLoaded", function () {
     var bar = document.querySelector(".ctabar");
     var buyEl = document.getElementById("buy");
-    if (!bar || !buyEl || !("IntersectionObserver" in window)) return;
-    new IntersectionObserver(function (es) {
-      var e = es[0];
-      /* #buy が視界の上に消えたときだけ出す（下にあるうちは出さない） */
-      bar.hidden = !(e.boundingClientRect.bottom < 0 && !e.isIntersecting);
+    if (!bar || !buyEl) return;
+    /* 2026-12-09 購入ボックスを本文の後ろ（独自データの後）へ移したので、条件を変えた：
+       1画面ぶん読み進めたら出し、購入ボックスそのものが見えている間だけ隠す（ボタンが二重に見えないように）。
+       IntersectionObserver の切り替わりだけに頼ると、一気に飛んだとき出ないことがあったので scroll で毎回測る */
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var r = buyEl.getBoundingClientRect();
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var visible = r.top < vh && r.bottom > 0;
+      bar.hidden = !((window.scrollY || window.pageYOffset) > vh && !visible);
       /* バーが出ている間はページ下端に余白を足し、フッターのリンクが隠れないようにする（2026/09/05 監査） */
       document.body.classList.toggle("ctabar-on", !bar.hidden);
-    }).observe(buyEl);
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
   });
 
   /* --- ふるさと納税：ポータルで絞り込む --------------------------------------
@@ -167,6 +178,20 @@
           var shown = ul ? parseInt(ul.getAttribute("data-shown"), 10) || 0 : 0;
           more.textContent = "全" + n + "品を見る →";
           more.hidden = n <= shown;
+        }
+      });
+      /* 蔵ページ：先頭10品の表と「残りのN品」の折りたたみ（2026-12-09）。
+         絞り込み後の件数に見出しを合わせ、0品なら隠す。先頭の表が空なら折りたたみを開く */
+      document.querySelectorAll("details.frest").forEach(function (det) {
+        var n = Array.prototype.filter.call(det.querySelectorAll("tr[data-p]"), function (tr) { return !tr.hidden; }).length;
+        var sum = det.querySelector("summary");
+        if (sum) sum.textContent = "残りの" + n + "品を見る";
+        det.hidden = n === 0;
+        var top = det.previousElementSibling;
+        if (top && top.classList.contains("tblwrap")) {
+          var m = Array.prototype.filter.call(top.querySelectorAll("tr[data-p]"), function (tr) { return !tr.hidden; }).length;
+          top.hidden = m === 0;
+          if (m === 0 && n > 0) det.open = true;
         }
       });
       document.querySelectorAll("[data-fsec]").forEach(function (sec) {

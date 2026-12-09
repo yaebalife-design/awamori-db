@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/awamori.css?v=20261029a">
+<link rel="stylesheet" href="assets/awamori.css?v=20261210a">
 <link rel="canonical" href="https://awamori-db.com/koshu">
 <meta property="og:site_name" content="泡盛DB">
 <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://awamori-db.com/assets/img/koshu.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script src="assets/awamori.js?v=20261029a" defer></script>
+<script src="assets/awamori.js?v=20261210a" defer></script>
 <script>(function(){try{var s=location.search;if(s.indexOf('ga=off')>-1){localStorage.setItem('adb_noga','1');}if(s.indexOf('ga=on')>-1){localStorage.removeItem('adb_noga');}if(localStorage.getItem('adb_noga')==='1'){window['ga-disable-G-ZYFBNN3H9E']=true;}}catch(e){}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYFBNN3H9E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZYFBNN3H9E');</script>
@@ -67,16 +67,348 @@
   公式で確認できた289銘柄（度数違いを含め318件）を年数別に並べ、<strong>古酒の割合</strong>まで併記した。
 </p>
 
-<div class="panel panel--note">
-  <p class="panel__h">「古酒の割合」という列について</p>
-  <p>公正競争規約 第4条第1項第1号は、古酒と表示できるものを「全量が古酒であるもの」と定めている。
-  古酒を60%だけ混ぜた商品は、中身に古酒が入っていても「古酒」とは名乗れない。
-  この列は、公式サイトが古酒の割合を明記している場合にその数字を表示している。
-  <strong>割合を明記しているのは52銘柄</strong>で、残りは公式に記載がないため「記載なし」とした。</p>
-  <p><a href="guide/koshu-kiyaku">→ 条文の解説を読む</a></p>
-</div>
+<section style="margin:30px 0;">
+<h2 class="h-sec">数字で見る：公式は古酒の割合をどこまで書いているか</h2>
+<dl class="facts">
+  <dt>古酒の銘柄</dt><dd><strong>289銘柄</strong>（公式で「古酒」と確認できたもの）</dd>
+  <dt>全量古酒と明記</dt><dd><strong>37銘柄</strong>　公式が「100%」「全量」と書いているもの（下の表）</dd>
+  <dt>割合の記載なし</dt><dd><strong>252銘柄</strong>　公式に割合が書かれていない。<span class="sub">全量古酒ではない、という意味ではない（書かれていないだけ）</span></dd>
+  <dt>古酒入りだが「古酒」と名乗っていない</dt><dd><strong>11商品</strong>　古酒を混ぜていると公式が書いているが、全量ではないため「古酒」と表示できない（下の表）</dd>
+</dl>
+<p style="font-size:13px;color:var(--muted);line-height:1.95;">「10年古酒」は、異なる年数の古酒を混ぜたときも<strong>いちばん若い古酒の年数</strong>を書く決まり（規約 第4条第1項第2号）。つまり「最低10年」で、平均10年ではない。
+<a href="guide/koshu-kiyaku">条文の解説</a></p>
+</section>
 
+<section style="margin:38px 0;">
+<h2 class="h-sec">古酒を混ぜているが「古酒」と名乗っていない商品</h2>
+<p style="font-size:13.5px;color:var(--ink-2);line-height:2;margin:-6px 0 12px;">
+  古酒をブレンドしていることを公式サイトが明記しているが、全量古酒ではないため
+  規約上「古酒」と表示できない商品。<strong>規約を守っている証拠</strong>であって、品質が劣るという意味ではない。
+</p>
+<div class="tblwrap"><table class="db">
+  <thead><tr><th>銘柄</th><th>酒造所</th><th>古酒の割合</th><th style="text-align:right;">ベースの年数</th></tr></thead>
+  <tbody>    <tr>
+      <td class="name"><a href="brand/higa-7643e699"><b>残波プレミアム30</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">5</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/higa-d07020b8"><b>ZANPA 43</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chatanchoro-2721c5a1"><b>一本松 PREMIUM</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chatanchoro">北谷長老酒造工場</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が40%（全量古酒ではない）"><span class="kv__bar"><i style="width:40%"></i></span>古酒40%</span></td>
+      <td data-label="ベースの年数" class="n">4</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/shinzato-2b6df0b6"><b>琉球GOLD</b></a></td>
+      <td data-label="酒造所"><a href="distillery/shinzato">新里酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">—</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/shinzato-595adbff"><b>琉球</b></a></td>
+      <td data-label="酒造所"><a href="distillery/shinzato">新里酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">—</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/higa-bb3fdb5d"><b>一升壺</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/higa-ca94431f"><b>ZANPA RED40</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/higa-9855a0b6"><b>琉球泡盛 ZANPA 沖縄LOVER</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が20%（全量古酒ではない）"><span class="kv__bar"><i style="width:20%"></i></span>古酒20%</span></td>
+      <td data-label="ベースの年数" class="n">—</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/kumejima-kumesen-90cde0dc"><b>久米島の久米仙 ブラウン</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/kumejima-kumesen-eb711e69"><b>ブラウン パウチタイプ</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/kumejima-kumesen-1b62123c"><b>久米島の久米仙 ブラック</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
+      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が51%（全量古酒ではない）"><span class="kv__bar"><i style="width:51%"></i></span>古酒51%</span></td>
+      <td data-label="ベースの年数" class="n">3</td>
+    </tr></tbody>
+</table></div>
+</section>
+<section style="margin:38px 0;"><h2 class="h-sec">商品名は「古酒」、公式の別の記述では古酒の割合が100%未満のもの</h2><p style="font-size:13.5px;color:var(--ink-2);line-height:2;margin:-6px 0 12px;">公式の商品名には「古酒」とあり、同じ蔵の公式サイトの別の記述では古酒の割合が100%未満と書かれている商品。このデータベースは割合の記述に従い、年数別の表と「全量古酒」の数には入れていない。表示が規約に合っているかどうかの判断はしていない（公式の2つの記述を並べている）。</p><div class="tblwrap"><table class="db"><thead><tr><th>銘柄</th><th>酒造所</th><th>公式に書かれた古酒の割合</th></tr></thead><tbody><tr><td class="name"><a href="brand/matsufuji-65c06e78"><b>松藤 古酒ブレンド</b></a></td><td data-label="酒造所"><a href="distillery/matsufuji">松藤（崎山酒造廠）</a><span class="sub">本島北部</span></td><td data-label="公式に書かれた古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td></tr><tr><td class="name"><a href="brand/takamine-e9362149"><b>おもと 3年古酒</b></a></td><td data-label="酒造所"><a href="distillery/takamine">髙嶺酒造所</a><span class="sub">八重山</span></td><td data-label="公式に書かれた古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が51%（全量古酒ではない）"><span class="kv__bar"><i style="width:51%"></i></span>古酒51%</span></td></tr></tbody></table></div></section>
+
+<section style="margin:38px 0;">
+<h2 class="h-sec">公式が「全量古酒」と明記している古酒</h2>
+<p style="font-size:13.5px;color:var(--ink-2);line-height:2;margin:-6px 0 12px;">
+  公式サイト・公式ショップに、古酒の割合が100%（全量）だと書かれている銘柄。年数の短い順。</p>
+<div class="tblwrap"><table class="db">
+  <thead><tr><th>銘柄</th><th>酒造所</th><th style="text-align:right;">年数</th><th style="text-align:right;">度数</th><th style="text-align:right;">公式価格</th></tr></thead>
+  <tbody>    <tr>
+      <td class="name"><a href="brand/kikunotsuyu-789e2490"><b>菊之露 宮古CLASSIC 2025</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kikunotsuyu">菊之露酒造</a><span class="sub">宮古</span></td>
+      <td data-label="年数" class="n">—</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥8,480</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/kikunotsuyu-fee7d082"><b>菊之露 宮古CLASSIC 2026</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kikunotsuyu">菊之露酒造</a><span class="sub">宮古</span></td>
+      <td data-label="年数" class="n">—</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥9,810</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/tsuhako-211c28e0"><b>太平古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/tsuhako">津波古酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">—</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-b5982cf7"><b>30度古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">—</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-1493adfb"><b>43度クース</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">—</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/shinzato-6cb4df48"><b>古酒琉球クラシック</b></a></td>
+      <td data-label="酒造所"><a href="distillery/shinzato">新里酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">25度</td>
+      <td data-label="公式価格" class="n">¥1,980〜¥3,300</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-7f678750"><b>まるた30度 3年古酒100％</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n">¥1,560〜¥2,700</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-fcd73e7d"><b>まるた30度クース</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-4e562d6c"><b>山原くいな 3年古酒100%</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n">¥2,700</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-4e562d6c"><b>山原くいな 3年古酒100%</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥4,180</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-97235e4d"><b>やんばるくいな（3升壺） 3年古酒100%</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥38,000</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-1f6c39d0"><b>やんばるくいな（5升壺） 3年古酒100%</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">3年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥50,000</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-1d1b5706"><b>忠孝5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥3,300〜¥5,898</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-cbbda081"><b>琉球城焼1升甕5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥23,650</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-0d0f8103"><b>琉球城焼3升甕5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥56,957</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-35636870"><b>琉球城焼5升甕5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥83,370</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/higa-06283018"><b>ZANPA PREMIUM 35</b></a></td>
+      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">35度</td>
+      <td data-label="公式価格" class="n">¥1,479〜¥2,860</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/kin-8d881d5d"><b>龍 5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/kin">金武酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">25度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-0b4839f3"><b>春雨5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-0b4839f3"><b>春雨5年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n"><span class="na">—</span></td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yamakawa-6f1a99ad"><b>さくらいちばん</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yamakawa">山川酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">25度</td>
+      <td data-label="公式価格" class="n">¥750〜¥2,370</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-4cfad6f0"><b>KUINA BLACK 5年古酒100%シルバー</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">40度</td>
+      <td data-label="公式価格" class="n">¥2,670</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/yanbaru-3af12f4b"><b>KUINA BLACK 5年古酒100%ゴールド</b></a></td>
+      <td data-label="酒造所"><a href="distillery/yanbaru">やんばる酒造</a><span class="sub">本島北部</span></td>
+      <td data-label="年数" class="n">5年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n">¥3,300</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/masahiro-162b2dde"><b>8年古酒 黄金まさひろ</b></a></td>
+      <td data-label="酒造所"><a href="distillery/masahiro">まさひろ酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">8年</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n">¥1,980〜¥5,335</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-8d039c80"><b>春雨8年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">8年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-8d039c80"><b>春雨8年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">8年</td>
+      <td data-label="度数" class="n"><span class="na">—</span></td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-25886f14"><b>忠孝10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">42度</td>
+      <td data-label="公式価格" class="n">¥6,489〜¥14,156</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-813a9e01"><b>琉球城焼豊見1升10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">42度</td>
+      <td data-label="公式価格" class="n">¥27,832</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-f24a1c84"><b>琉球城焼1升甕10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">42度</td>
+      <td data-label="公式価格" class="n">¥32,577</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-3e7e03bc"><b>琉球城焼3升甕10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">42度</td>
+      <td data-label="公式価格" class="n">¥91,218</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-5664ba03"><b>琉球城焼5升甕10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">42度</td>
+      <td data-label="公式価格" class="n">¥146,510</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-7d373d4c"><b>春雨10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">43度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-7d373d4c"><b>春雨10年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n"><span class="na">—</span></td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/okinohikari-d5f59923"><b>35度10年古酒沖之光</b></a></td>
+      <td data-label="酒造所"><a href="distillery/okinohikari">沖之光酒造</a><span class="sub">宮古</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">35度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/okinohikari-12f59fe2"><b>30度10年古酒2001年</b></a></td>
+      <td data-label="酒造所"><a href="distillery/okinohikari">沖之光酒造</a><span class="sub">宮古</span></td>
+      <td data-label="年数" class="n">10年</td>
+      <td data-label="度数" class="n">30度</td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-fe42982a"><b>忠孝15年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">15年</td>
+      <td data-label="度数" class="n">40度</td>
+      <td data-label="公式価格" class="n">¥11,795〜¥23,590</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-c380f3b0"><b>琉球城焼1升甕15年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">15年</td>
+      <td data-label="度数" class="n">40度</td>
+      <td data-label="公式価格" class="n">¥39,325</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-78aae24c"><b>琉球城焼5升甕15年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">15年</td>
+      <td data-label="度数" class="n">40度</td>
+      <td data-label="公式価格" class="n">¥205,607</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/chuko-edb9b151"><b>琉球城焼3升甕15年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/chuko">忠孝酒造</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">15年</td>
+      <td data-label="度数" class="n">40度</td>
+      <td data-label="公式価格" class="n">¥126,675</td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-eeb906f4"><b>春雨15年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">15年</td>
+      <td data-label="度数" class="n"><span class="na">—</span></td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr>    <tr>
+      <td class="name"><a href="brand/miyazato-d2651b83"><b>春雨20年古酒</b></a></td>
+      <td data-label="酒造所"><a href="distillery/miyazato">宮里酒造所</a><span class="sub">那覇・南部</span></td>
+      <td data-label="年数" class="n">20年</td>
+      <td data-label="度数" class="n"><span class="na">—</span></td>
+      <td data-label="公式価格" class="n"><span class="na">—</span></td>
+    </tr></tbody>
+</table></div>
+</section>
+
+<section style="margin:38px 0 10px;">
+<h2 class="h-sec">年数から探す</h2>
+<p style="font-size:13px;color:var(--muted);line-height:1.95;margin:-6px 0 12px;">
+  「古酒の割合」の列は、公式サイトが割合を明記している場合にその数字を表示している。</p>
 <div class="chips"><a class="chip" href="#y3">3年 <small>63</small></a><a class="chip" href="#y4">4年 <small>1</small></a><a class="chip" href="#y5">5年 <small>51</small></a><a class="chip" href="#y6">6年 <small>2</small></a><a class="chip" href="#y7">7年 <small>7</small></a><a class="chip" href="#y8">8年 <small>11</small></a><a class="chip" href="#y10">10年 <small>37</small></a><a class="chip" href="#y11">11年 <small>1</small></a><a class="chip" href="#y12">12年 <small>6</small></a><a class="chip" href="#y13">13年 <small>2</small></a><a class="chip" href="#y14">14年 <small>5</small></a><a class="chip" href="#y15">15年 <small>10</small></a><a class="chip" href="#y17">17年 <small>2</small></a><a class="chip" href="#y18">18年 <small>7</small></a><a class="chip" href="#y20">20年 <small>3</small></a><a class="chip" href="#y21">21年 <small>1</small></a><a class="chip" href="#y22">22年 <small>2</small></a><a class="chip" href="#y25">25年 <small>1</small></a><a class="chip" href="#y27">27年 <small>1</small></a><a class="chip" href="#y32">32年 <small>1</small></a><a class="chip" href="#y38">38年 <small>1</small></a><a class="chip" href="#y40">40年 <small>1</small></a><a class="chip" href="#y50">50年 <small>1</small></a><a class="chip" href="#yunknown">年数の記載なし <small>102</small></a></div>
+</section>
 
 <div class="tl">
 <section class="tl__node" id="y3"><span class="tl__year">3<i>年</i></span><div class="tl__head"><h2>3年貯蔵の古酒</h2><span>63銘柄</span> <a class="tl__more" href="koshu/3">3年古酒のページ →</a></div><div class="tblwrap"><table class="db"><thead><tr><th>銘柄</th><th>酒造所</th><th style="text-align:right;">度数</th><th style="text-align:right;">容量</th><th style="text-align:right;">公式価格</th><th>古酒の割合</th></tr></thead><tbody>    <tr>
@@ -2342,74 +2674,6 @@
       <td data-label="古酒の割合"><span class="kv kv--none" title="古酒の割合について公式サイトに記載がありません">割合の記載なし</span></td>
     </tr></tbody></table></div></section>
 </div>
-
-<section style="margin:52px 0;">
-<h2 class="h-sec">古酒を混ぜているが「古酒」と名乗っていない商品</h2>
-<p style="font-size:13.5px;color:var(--ink-2);line-height:2;margin:-6px 0 12px;">
-  次の商品は、古酒をブレンドしていることを公式サイトが明記しているが、全量古酒ではないため
-  規約上「古酒」と表示できない。<strong>規約を守っている証拠</strong>であって、品質が劣るという意味ではない。
-</p>
-<div class="tblwrap"><table class="db">
-  <thead><tr><th>銘柄</th><th>酒造所</th><th>古酒の割合</th><th style="text-align:right;">ベースの年数</th></tr></thead>
-  <tbody>    <tr>
-      <td class="name"><a href="brand/higa-7643e699"><b>残波プレミアム30</b></a></td>
-      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">5</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/higa-d07020b8"><b>ZANPA 43</b></a></td>
-      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/chatanchoro-2721c5a1"><b>一本松 PREMIUM</b></a></td>
-      <td data-label="酒造所"><a href="distillery/chatanchoro">北谷長老酒造工場</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が40%（全量古酒ではない）"><span class="kv__bar"><i style="width:40%"></i></span>古酒40%</span></td>
-      <td data-label="ベースの年数" class="n">4</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/shinzato-2b6df0b6"><b>琉球GOLD</b></a></td>
-      <td data-label="酒造所"><a href="distillery/shinzato">新里酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">—</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/shinzato-595adbff"><b>琉球</b></a></td>
-      <td data-label="酒造所"><a href="distillery/shinzato">新里酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">—</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/higa-bb3fdb5d"><b>一升壺</b></a></td>
-      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/higa-ca94431f"><b>ZANPA RED40</b></a></td>
-      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が60%（全量古酒ではない）"><span class="kv__bar"><i style="width:60%"></i></span>古酒60%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/higa-9855a0b6"><b>琉球泡盛 ZANPA 沖縄LOVER</b></a></td>
-      <td data-label="酒造所"><a href="distillery/higa">比嘉酒造</a><span class="sub">本島中部</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が20%（全量古酒ではない）"><span class="kv__bar"><i style="width:20%"></i></span>古酒20%</span></td>
-      <td data-label="ベースの年数" class="n">—</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/kumejima-kumesen-90cde0dc"><b>久米島の久米仙 ブラウン</b></a></td>
-      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/kumejima-kumesen-eb711e69"><b>ブラウン パウチタイプ</b></a></td>
-      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr>    <tr>
-      <td class="name"><a href="brand/kumejima-kumesen-1b62123c"><b>久米島の久米仙 ブラック</b></a></td>
-      <td data-label="酒造所"><a href="distillery/kumejima-kumesen">久米島の久米仙</a><span class="sub">久米島</span></td>
-      <td data-label="古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が51%（全量古酒ではない）"><span class="kv__bar"><i style="width:51%"></i></span>古酒51%</span></td>
-      <td data-label="ベースの年数" class="n">3</td>
-    </tr></tbody>
-</table></div>
-</section>
-<section style="margin:38px 0;"><h2 class="h-sec">商品名は「古酒」、公式の別の記述では古酒の割合が100%未満のもの</h2><p style="font-size:13.5px;color:var(--ink-2);line-height:2;margin:-6px 0 12px;">公式の商品名には「古酒」とあり、同じ蔵の公式サイトの別の記述では古酒の割合が100%未満と書かれている商品。このデータベースは割合の記述に従い、年数別の表と「全量古酒」の数には入れていない。表示が規約に合っているかどうかの判断はしていない（公式の2つの記述を並べている）。</p><div class="tblwrap"><table class="db"><thead><tr><th>銘柄</th><th>酒造所</th><th>公式に書かれた古酒の割合</th></tr></thead><tbody><tr><td class="name"><a href="brand/matsufuji-65c06e78"><b>松藤 古酒ブレンド</b></a></td><td data-label="酒造所"><a href="distillery/matsufuji">松藤（崎山酒造廠）</a><span class="sub">本島北部</span></td><td data-label="公式に書かれた古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が10%（全量古酒ではない）"><span class="kv__bar"><i style="width:10%"></i></span>古酒10%</span></td></tr><tr><td class="name"><a href="brand/takamine-e9362149"><b>おもと 3年古酒</b></a></td><td data-label="酒造所"><a href="distillery/takamine">髙嶺酒造所</a><span class="sub">八重山</span></td><td data-label="公式に書かれた古酒の割合"><span class="kv kv--part" title="公式の記述では古酒の割合が51%（全量古酒ではない）"><span class="kv__bar"><i style="width:51%"></i></span>古酒51%</span></td></tr></tbody></table></div></section>
 
 <div class="panel">
   <p>度数や地域と掛け合わせて絞り込みたい場合は
