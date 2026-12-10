@@ -1085,3 +1085,17 @@ table.db.ftbl .ftbl__p{white-space:nowrap;font-size:12px;color:var(--muted);}
 
 /* 購入ボタンの間の1x1の計測画像を横並びから外す（スマホで Yahoo! ボタンだけ右にずれていた。2026-12-10） */
 .btns>img{position:absolute;width:1px;height:1px;}
+/* 蔵ページの度数の早見表（2026-12-10）。table.db の狭い画面用の組み替えは掛けない */
+.abvq-wrap{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;}
+table.abvq{width:100%;border-collapse:collapse;}
+table.abvq th,table.abvq td{padding:10px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);}
+table.abvq tr:last-child th,table.abvq tr:last-child td{border-bottom:none;}
+table.abvq th{white-space:nowrap;font-weight:700;font-size:14px;color:var(--indigo);background:var(--indigo-soft);}
+table.abvq th small{display:block;font-weight:400;font-size:11px;color:var(--muted-2);}
+.abvq__l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;line-height:1.7;}
+.abvq__l a{color:var(--indigo);font-weight:600;text-decoration:none;}
+.abvq__l a:hover{text-decoration:underline;}
+.abvq__l small{margin-left:5px;font-family:var(--mono);font-size:11px;color:var(--muted-2);}
+.abvq__m{color:var(--amber-deep);font-weight:700;margin-left:1px;}
+@media(max-width:600px){table.abvq th,table.abvq td{padding:9px 10px;}table.abvq th{white-space:normal;}
+  .abvq__l{gap:0 14px;}.abvq__l a{display:inline-block;padding-block:8px;}}
