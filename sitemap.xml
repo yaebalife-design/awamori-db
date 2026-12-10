@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://awamori-db.com/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://awamori-db.com/find</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/koshu</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/find</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/koshu</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/hanazake</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://awamori-db.com/tour</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://awamori-db.com/furusato</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://awamori-db.com/calorie</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/about</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/calorie</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/about</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/disclaimer</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://awamori-db.com/privacy</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://awamori-db.com/contact</loc><lastmod>2026-09-05</lastmod></url>
   <url><loc>https://awamori-db.com/region/</loc><lastmod>2026-09-02</lastmod></url>
   <url><loc>https://awamori-db.com/guide/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://awamori-db.com/distillery/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/region/north</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/distillery/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/region/north</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/region/central</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/region/naha_south</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/region/naha_south</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/region/kume</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/region/miyako</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/region/yaeyama</loc><lastmod>2026-12-10</lastmod></url>
@@ -30,7 +30,7 @@
   <url><loc>https://awamori-db.com/distillery/yanbaru</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/sakimoto</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/onna</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/distillery/yamakawa</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/distillery/yamakawa</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/matsufuji</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/kin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/kusunosato</loc><lastmod>2026-12-10</lastmod></url>
@@ -47,7 +47,7 @@
   <url><loc>https://awamori-db.com/distillery/kumesen</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/miyazato</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/okishukyo</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/distillery/zuisen</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/distillery/zuisen</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/mizuho</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/shikina</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/yoneshima</loc><lastmod>2026-12-10</lastmod></url>
@@ -68,391 +68,392 @@
   <url><loc>https://awamori-db.com/distillery/yaesen</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/tamanaha</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/distillery/hateruma</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/koshu-kiyaku</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/abv</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/awamori-shochu</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/koshu-kiyaku</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/abv</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/awamori-shochu</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/guide/hanazake</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/awanami</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/awanami</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/guide/donan</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/awards</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/price</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/volume</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/guide/storage</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chatanchoro-26db0f2d</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/awards</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/price</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/volume</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/guide/storage</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chatanchoro-26db0f2d</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chatanchoro-2721c5a1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chatanchoro-477ce627</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chatanchoro-477ce627</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chatanchoro-9cea2dee</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chatanchoro-9ffce5a7</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chatanchoro-9ffce5a7</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chatanchoro-afc0c479</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chatanchoro-ffac311b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-080e79db</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-12a792a4</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-1a7b7318</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-080e79db</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-12a792a4</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-1a7b7318</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-1a9cef1f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-1d1b5706</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-1d1b5706</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-208c54de</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-25886f14</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-2ff4f4eb</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-36baa14e</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-25886f14</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-2ff4f4eb</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-36baa14e</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-3875747f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-3c0c5e14</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-54765313</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-660a869f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-6a3163a8</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-6de177fc</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-3c0c5e14</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-54765313</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-660a869f</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-6a3163a8</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-6de177fc</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-7cc11ccf</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-813a9e01</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-842f3a20</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-938b4c70</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-938b4c70</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-9ba24241</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-a29a1b9c</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-aa6e47a5</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-ae6d4790</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-aea3a99a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-b8fc10e3</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-ae6d4790</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-aea3a99a</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-b8fc10e3</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-c097e7fb</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-c0ac49aa</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-e9bebce7</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-ec639d04</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-ed49aa1a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-eed565e6</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-eed565e6</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/chuko-f1a4839e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-f51eaf58</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/chuko-fe42982a</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-f51eaf58</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/chuko-fe42982a</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/donan-89baf10c</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/donan-a074e9c8</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/donan-a21a4230</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/hateruma-3b425e2c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/helios-351950ea</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/helios-d2918955</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/hateruma-3b425e2c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/helios-351950ea</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/helios-d2918955</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-06283018</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-2c29739b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-34189447</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-2c29739b</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-34189447</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-528a872d</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-64bd2d6d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-6c148d5c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-6cd163b1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-7643e699</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-7e3fb46e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-9855a0b6</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-6c148d5c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-6cd163b1</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-7643e699</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-7e3fb46e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-9855a0b6</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-9cf3e668</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-b1baaf37</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-bb3fdb5d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-ca94431f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/higa-d07020b8</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-b1baaf37</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-bb3fdb5d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-ca94431f</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/higa-d07020b8</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-eac1a5cf</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/higa-fccf703c</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/iheya-0cf96c98</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/iheya-f9fa6c4a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ikehara-3ff44926</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ikehara-3ff44926</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikehara-56ed3ddb</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikehara-7e885642</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ikehara-cab56495</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ikehara-cab56495</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikehara-d9f5f92f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ikema-1f20dc3d</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ikema-1f20dc3d</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikema-1f2b8a61</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikema-3d206715</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ikema-4b65a470</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ikema-beafa003</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/irinamihira-45739394</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ikema-beafa003</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/irinamihira-45739394</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/irinamihira-773939bd</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/irinamihira-8bf69ffc</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/irinamihira-8d2a3449</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/irinamihira-9f38f33f</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/irinamihira-8d2a3449</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/irinamihira-9f38f33f</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/irinamihira-ea221ac1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ishikawa-22bdf126</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ishikawa-22bdf126</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ishikawa-2b1c3868</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ishikawa-c50bf95e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/ishikawa-db8adb83</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/ishikawa-db8adb83</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/ishikawa-f9a49a06</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-0b1f75c8</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-17c81c6e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-27180935</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-38fab7d0</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-17c81c6e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-27180935</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-38fab7d0</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-3b97886b</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-61a3ef3a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-6a21a0d0</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-7581d0fa</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-6a21a0d0</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-7581d0fa</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-75ce144a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-80c293f0</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-80c293f0</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-bac6b078</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-cde286d9</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-cde286d9</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-df364d4e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamimura-e2f46cc1</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamimura-e2f46cc1</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamimura-ea24f4bb</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamiya-021aec10</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamiya-0a8076da</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamiya-4cc3795f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamiya-7c7b41f4</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamiya-8006c84e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kamiya-c94d1b67</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamiya-4cc3795f</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamiya-7c7b41f4</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamiya-8006c84e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kamiya-c94d1b67</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kamiya-f7bf6ebf</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-047f8756</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-12890875</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-1c9b0c26</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-44a3749e</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-12890875</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-1c9b0c26</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-44a3749e</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-51ff81a6</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-692db175</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-8d0f31d9</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-9f18885e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-aa0c68d0</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-aa0c68d0</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-aa84e6d7</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-b17534a9</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-be271d26</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-c2bf2f76</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-c4de5c55</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-cf910feb</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-c2bf2f76</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-c4de5c55</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-cf910feb</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-dc5d9388</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-df296183</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kikunotsuyu-e5d826f5</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-df296183</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kikunotsuyu-e5d826f5</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kikunotsuyu-fa39e989</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kin-43c23564</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kin-46e108fd</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kin-43c23564</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kin-46e108fd</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kin-7dbb728c</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kin-8d881d5d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-027e4c58</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-1b62123c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-32b88f9d</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-027e4c58</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-1b62123c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-32b88f9d</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-467fe286</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-48a9b18a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-4997197d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-66046964</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-4997197d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-66046964</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-7e8ca5e9</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-90cde0dc</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-90cde0dc</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-9427d53a</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-aff7d1c9</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-c166f43d</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumejima-kumesen-d4fa8953</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-eb711e69</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-fef78d07</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/kumesen-d4463567</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-eb711e69</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumejima-kumesen-fef78d07</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/kumesen-d4463567</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kumesen-dddbcaf3</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/kusunosato-e2479b43</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/masahiro-11db4d9e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/masahiro-162b2dde</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/masahiro-11db4d9e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/masahiro-162b2dde</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/masahiro-519cb439</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/masahiro-7a4322a4</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/masahiro-890e3907</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/masahiro-b4b74a64</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/masahiro-dbc566b0</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/masahiro-f59be01b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/matsufuji-65c06e78</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/matsufuji-7b0e5cfc</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/matsufuji-818e4d22</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/masahiro-b4b74a64</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/masahiro-dbc566b0</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/masahiro-f59be01b</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/matsufuji-65c06e78</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/matsufuji-7b0e5cfc</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/matsufuji-818e4d22</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/matsufuji-dac23492</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/matsufuji-ecda667a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyanohana-2bcd4fed</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyanohana-3c840f3e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyanohana-511e6bbc</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/matsufuji-ecda667a</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyanohana-2bcd4fed</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyanohana-3c840f3e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyanohana-511e6bbc</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/miyanohana-5fa57f82</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyanohana-63f908ec</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyanohana-734ad271</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyanohana-63f908ec</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyanohana-734ad271</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/miyanohana-76fd3fa2</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/miyazato-0b4839f3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyazato-26999583</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyazato-7d373d4c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/miyazato-8d039c80</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyazato-26999583</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyazato-7d373d4c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/miyazato-8d039c80</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/miyazato-d2651b83</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/miyazato-eeb906f4</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-0a9df1d1</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-0c441e33</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-12ea0579</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-16baedca</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-1a0bbf8d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-2dae0563</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-2fab1191</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-33c713f9</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-462a07c3</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-12ea0579</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-16baedca</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-1a0bbf8d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-2dae0563</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-2fab1191</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-33c713f9</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-462a07c3</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-50bbdae0</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-5767068c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-5767068c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-6f07ba3e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-95cc6d07</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-99df1703</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-b0b2ad22</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-95cc6d07</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-99df1703</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-b0b2ad22</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-b4539205</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-c371389e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/mizuho-e354cefc</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-c371389e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/mizuho-e354cefc</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/mizuho-fefae939</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-13d0e274</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-13d0e274</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-267072f4</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-3173dfdb</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-34cf39c2</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-377ba3fb</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-377ba3fb</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-47cf94ca</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-4cc2a86b</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-4cc2a86b</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-6d724984</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-6effc73c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-6effc73c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-898131bb</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-a140111a</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-a140111a</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-a78dac91</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-b06be6c4</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-b06be6c4</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-c00ae4fe</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-c0ba18e6</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-c823305b</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-d0f5a92d</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-d341b9c5</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-ea7a3ae8</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/nakijin-f7b170e5</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-ea7a3ae8</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/nakijin-f7b170e5</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/nakijin-fd9f2273</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okinohikari-12f59fe2</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okinohikari-d5f59923</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okinohikari-12f59fe2</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okinohikari-d5f59923</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/okinohikari-ee6ff7b3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-0a891e5a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-1e24395d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-3dec3f5d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-485ee357</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-5ff94e30</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/okishukyo-afc54002</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-0a891e5a</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-1e24395d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-3dec3f5d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-485ee357</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-5ff94e30</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/okishukyo-afc54002</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/onna-068e6cb8</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-0ea2c855</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-0ea2c855</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-3b4828e0</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-9730dbcd</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-ed36a6d5</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-4fb030e3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-572b4c31</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-5dc9ff9c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-4fb030e3</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-572b4c31</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-5dc9ff9c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-5f9439ff</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-6d57c58b</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-6d57c58b</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-6db6ad9b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-85062e91</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-85062e91</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-a5cc02c8</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-a6d974aa</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-d069557f</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/sakimoto-yonaguni-e45a17db</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/seifuku-0c6157cc</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/seifuku-810bb56e</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/seifuku-0c6157cc</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/seifuku-810bb56e</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shikina-2b65e612</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shikina-2bce711f</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shikina-2bce711f</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shikina-63538332</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shikina-85e92e37</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shinzato-2b6df0b6</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shinzato-2b6df0b6</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shinzato-2c7c44b3</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shinzato-572ebb94</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shinzato-595adbff</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shinzato-595adbff</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shinzato-5dacc4f4</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shinzato-6cb4df48</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shinzato-6cb4df48</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shinzato-8118b313</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shinzato-a57a1611</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/shinzato-ae69a638</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shinzato-a57a1611</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/shinzato-ae69a638</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/shinzato-d3630e84</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/takamine-55b1effb</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/takamine-55b1effb</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/takamine-bf0acf36</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/takamine-c3852af9</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/takamine-c3852af9</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/takamine-d464eec3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/takamine-e9362149</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/takamine-e9362149</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-193afa43</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-20952309</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-33da39b7</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-535b20a9</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-59d69cf0</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-5aed682e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-76acb7df</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-20952309</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-33da39b7</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-535b20a9</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-59d69cf0</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-5aed682e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-76acb7df</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-89f40b53</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-943fdb64</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-a3b1ab65</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-a3b1ab65</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-a53090a2</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-a6576546</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-a6576546</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-b1c819f0</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/taragawa-bbb05a94</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-c8b5d92a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-e7784a20</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/taragawa-f89bca40</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-c8b5d92a</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-e7784a20</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/taragawa-f89bca40</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tokuyama-048bab82</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tokuyama-5d3ad777</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tokuyama-e554b7c1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/tsuhako-211c28e0</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/tsuhako-211c28e0</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tsuhako-6ccee11a</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tsuhako-de0b342e</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/tsukayama-8039b142</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/tsukayama-bbbfc2d5</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/uehara-ca66f254</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/uehara-cbecafe1</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/tsukayama-bbbfc2d5</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/uehara-ca66f254</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/uehara-cbecafe1</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-0e777be1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-1aa4d4f4</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-1aa4d4f4</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-21d124f3</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-221d1764</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-26eb5c3d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-4920a8ae</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-26eb5c3d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-4920a8ae</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-4e4498d5</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-5f3cb33c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-5f3cb33c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-6da2ae9b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-7b5b2d64</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-80dd33cf</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-92ca9436</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-7b5b2d64</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-80dd33cf</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-92ca9436</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-964f74e2</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-a12e9f98</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-a12e9f98</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-a25ad801</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-d05b8653</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-d05b8653</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yaesen-f823cd6f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yaesen-fa19217f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-02333101</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-0499240e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-16c5522c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-2520f4cf</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yaesen-fa19217f</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-02333101</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-0499240e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-16c5522c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-2520f4cf</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yamakawa-34d54197</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-46db2971</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-484b57ff</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-49112adb</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-4ea75d33</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-5a6ac01d</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-46db2971</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-484b57ff</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-49112adb</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-4ea75d33</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-5a6ac01d</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yamakawa-6f1a99ad</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-79c7c5c6</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-7d880fca</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-87243e19</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-998c87d8</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-79c7c5c6</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-7d880fca</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-87243e19</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-998c87d8</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yamakawa-9d256ce4</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-a4c9a673</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-b3bfe580</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-a4c9a673</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-b3bfe580</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yamakawa-b4b23b51</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-c84e0831</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-cfbdadf3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-d534fde2</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-d7577a16</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-da89e9e1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-e15c4a93</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yamakawa-e5af2185</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-c84e0831</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-cfbdadf3</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-d534fde2</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-d7577a16</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-da89e9e1</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-e15c4a93</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yamakawa-e5af2185</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yamakawa-f041a476</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-0bc3a2ef</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-0bc3a2ef</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yanbaru-1493adfb</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-1880c65c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-37b343a1</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-1880c65c</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-37b343a1</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yanbaru-3af12f4b</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-4cfad6f0</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-4e562d6c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-4cfad6f0</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-4e562d6c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yanbaru-6461f641</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-7f678750</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-af76e83e</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-b5982cf7</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-7f678750</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-af76e83e</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-b5982cf7</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yanbaru-f3a44ab1</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yanbaru-fcd73e7d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-198359df</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-1bce9673</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-47395e4a</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-5551a75c</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yanbaru-fcd73e7d</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-198359df</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-1bce9673</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-47395e4a</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-5551a75c</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yoneshima-6e0c8e69</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yoneshima-8038820c</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-8d856749</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-8d856749</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yoneshima-b2cf538d</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/yoneshima-c2fe51bf</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/yoneshima-c2fe51bf</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://awamori-db.com/brand/yoneshima-e36eb9ad</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-55daf1de</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-6ba778f9</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-81010f81</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-8d4c3844</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-98e48c2f</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-c5c7ff58</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-d7292cfa</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/brand/zuisen-d873b480</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/20</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/25</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/30</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/35</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/40</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/41</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/42</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/43</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/abv/44</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/koshu/10</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/koshu/3</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://awamori-db.com/koshu/5</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-55daf1de</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-6ba778f9</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-81010f81</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-8d4c3844</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-98e48c2f</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-c5c7ff58</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-d0f09090</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-d7292cfa</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/brand/zuisen-d873b480</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/20</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/25</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/30</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/35</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/40</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/41</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/42</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/43</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/abv/44</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/koshu/10</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/koshu/3</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://awamori-db.com/koshu/5</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
